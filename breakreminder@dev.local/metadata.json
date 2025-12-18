@@ -1,0 +1,8 @@
+{
+  "name": "BreakReminder",
+  "description": "Reminder for 20-20-20 rule",
+  "uuid": "breakreminder@dev.local",
+  "shell-version": [
+    "46"
+  ]
+}
